@@ -1,0 +1,10 @@
+target/
+dbt_packages/
+logs/
+*.parquet
+*.csv
+!data/reference/taxi_zone_lookup.csv
+.DS_Store
+__pycache__/
+.venv/
+.env
